@@ -1,9 +1,0 @@
-RTO-MS LAPTOP SETUP
-
-1. Internet ON rakhein.
-2. SETUP_RTO_MS.bat par double-click karein. First setup mein Node.js 20.19+ aur Python 3.10+ installed hona chahiye.
-3. Setup complete hone ke baad Desktop par RTO Management System icon banega.
-4. Icon double-click karein. App browser mein http://localhost:3006 par khulega.
-5. Band karne ke liye STOP_RTO_MS.bat chalayein.
-
-Note: Ye local laptop app hai. Server window ko band na karein jab tak app use kar rahe hain. Database data/rto_ms.db mein hai.
