@@ -1,0 +1,6 @@
+{
+  "name": "RTO-MS — Regional Transport Office Management System",
+  "description": "Centralized Regional Transport Office Management System managing applicants, learner and permanent driving licences, vehicle registrations, insurance, PUC certificates, traffic fines, payments, QR verification, and PDF reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
